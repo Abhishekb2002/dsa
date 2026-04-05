@@ -1,0 +1,18 @@
+import java.util.*;
+
+public class TcsinputCase4 {
+
+  public static void main(String args[]) {
+    Scanner sc = new Scanner(System.in);
+
+    int n = sc.nextInt();
+
+    sc.nextLine();
+
+    String s = sc.nextLine();
+
+    System.out.println(n + " " + s);
+
+    sc.close();
+  }
+}
